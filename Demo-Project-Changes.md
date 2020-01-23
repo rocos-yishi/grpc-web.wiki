@@ -1,5 +1,5 @@
-## Update helloworld.proto
-Added `interval` and `message_size` fields:
+## Updates
+Updated the `helloworld.proto` file, added `interval` and `message_size` fields:
 ```
 message RepeatHelloRequest {
   string name = 1;
@@ -12,7 +12,7 @@ message RepeatHelloRequest {
 Other changes: https://github.com/rocos-yishi/grpc-web/commit/4118fb6fa436b56800bc8dc89cbb77fc06955637
 
 
-## Test
+## Tests
 
 Run `server.js` as grpcServer
 
